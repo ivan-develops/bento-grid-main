@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
 :root {
     --Purple-100: hsl(254, 88%, 90%);
     --Purple-500: hsl(256, 67%, 59%);
@@ -6,9 +8,125 @@
     --Yellow-500: hsl(39, 100%, 71%);
 
     --White: hsl(0, 0%, 100%);
+    --Grey: hsl(0, 0%, 96%);
     --Black: hsl(0, 0%, 7%);
+
+    /* Weights: 400, 500 */
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: var(--Grey);
+    font-family: "DM Sans", sans-serif;
+    font-size: 18px; /* TODO: parece que el tamaño estandar es el small 18px */
+    font-weight: 500;
+    color: var(--Black);
+    line-height: 0.9;
+    display: flex;
+    justify-content: center;
 }
 
-body {
+.grid {
+    max-width: calc(100% - 1.4rem);
+    margin: 2.7rem 1.4rem;
+    display: grid;
+    gap: 2.5rem;
+}
+.box {
+    border-radius: 1rem;
+    padding: 1.4rem;
+}
+.title {
+    font-size: 3.7rem;
+    font-weight: 450;
+    
+    .highlight{
+        color: var(--Yellow-500);
+    }
+}
+.normal {
+    font-weight: 600;
+    font-size: 2.2rem;
+    letter-spacing: -2px;
+}
+.small {
+    font-size: 1.5rem;
+}
+.italic {
+    font-style: italic;
+}
+.white {
+    color: var(--White);
+}
+
+.social {
+    padding: 3.5rem;
+    text-align: center;
+    background: var(--Purple-500);
+
+    img {
+        width: 16rem;
+        margin-top: 1.7rem ;
+        margin-bottom: .5rem;
+    }
+}
+
+.manage {
     background: var(--White);
+
+    img {
+        width: 100%;
+        margin-bottom: 1.5rem;
+    }
+}
+
+.maintain {
+    background: var(--Yellow-500);
+
+    img {
+        width: 100%;
+    }
+}
+
+.schedule {
+    background: var(--Purple-100);
+
+    img {
+        width: 100%;
+    }
+}
+
+.grow {
+    background: var(--Purple-500);
+
+    img {
+        width: 100%;
+    }
+}
+
+.faster {
+    background: var(--Purple-100);
+
+    img {
+        width: 100%;
+    }
+}
+
+.create {
+    background: var(--Yellow-100);
+
+    img {
+        width: 100%;
+    }
+}
+
+.write{
+    background: var(--Yellow-500);
+
+    img {
+        width: 100%;
+    }
 }

@@ -54,6 +54,10 @@ body {
 }
 .small {
     font-size: 1.5rem;
+    line-height: 1;
+}
+.big {
+    font-size: 2.6rem;
 }
 .italic {
     font-style: italic;
@@ -61,7 +65,6 @@ body {
 .white {
     color: var(--White);
 }
-
 .social {
     padding: 3.5rem;
     text-align: center;
@@ -69,11 +72,10 @@ body {
 
     img {
         width: 16rem;
-        margin-top: 1.7rem ;
+        margin-top: 1.8rem ;
         margin-bottom: .5rem;
     }
 }
-
 .manage {
     background: var(--White);
 
@@ -82,39 +84,58 @@ body {
         margin-bottom: 1.5rem;
     }
 }
-
 .maintain {
     background: var(--Yellow-500);
-
+    height: 17.5rem;
+    overflow: hidden;
+    
     img {
-        width: 100%;
+        margin-top: 1.5rem;
+        width: 67%;
     }
 }
-
 .schedule {
     background: var(--Purple-100);
-
+    text-align: center;
+    padding: 2.8rem 1.4rem;
+    display: grid;
+    gap: 2rem;
+    
     img {
         width: 100%;
     }
 }
-
 .grow {
     background: var(--Purple-500);
-
+    text-align: center;
+    padding: 2.1rem 4rem;
+    
     img {
-        width: 100%;
+        width: 18.6rem;
+        margin-bottom: 3rem;
     }
 }
-
 .faster {
-    background: var(--Purple-100);
+    background: var(--White);
+    padding: 1.6rem 1.6rem;
 
+    .percent {
+        margin-top: 0.5rem; 
+        font-size: 3.9rem;
+        font-weight: 600;
+        display: flex;
+
+        .percent__higher {
+            align-self:center 
+        } 
+    }
+    .small {
+        margin: 1.5rem 0 ;
+    }
     img {
-        width: 100%;
+        width: 15rem; 
     }
 }
-
 .create {
     background: var(--Yellow-100);
 
@@ -122,7 +143,6 @@ body {
         width: 100%;
     }
 }
-
 .write{
     background: var(--Yellow-500);
 

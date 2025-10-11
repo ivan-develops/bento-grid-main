@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
-
 :root {
     --Purple-100: hsl(254, 88%, 90%);
     --Purple-500: hsl(256, 67%, 59%);
@@ -21,7 +20,7 @@
 body {
     background: var(--Grey);
     font-family: "DM Sans", sans-serif;
-    font-size: 18px; /* TODO: parece que el tamaño estandar es el small 18px */
+    font-size: 18px;
     font-weight: 500;
     color: var(--Black);
     line-height: 0.9;
@@ -30,12 +29,24 @@ body {
 }
 
 .grid {
-    max-width: calc(100% - 1.4rem);
+    max-width: 495px;
     margin: 2.7rem 1.4rem;
     display: grid;
     gap: 2.5rem;
+
+     grid-template-areas:   "social"
+                            "manage"
+                            "maintain"
+                            "schedule"
+                            "grow"
+                            "faster"
+                            "create"
+                            "write";
+        grid-template-columns: repeat(1, 1fr);
+    
 }
 .box {
+    
     border-radius: 1rem;
     padding: 1.4rem;
 }
@@ -66,6 +77,7 @@ body {
     color: var(--White);
 }
 .social {
+    grid-area: social;
     padding: 3.5rem;
     text-align: center;
     background: var(--Purple-500);
@@ -77,6 +89,7 @@ body {
     }
 }
 .manage {
+    grid-area: manage;
     background: var(--White);
 
     img {
@@ -85,6 +98,7 @@ body {
     }
 }
 .maintain {
+    grid-area: maintain;
     background: var(--Yellow-500);
     height: 17.5rem;
     overflow: hidden;
@@ -95,17 +109,19 @@ body {
     }
 }
 .schedule {
+    grid-area: schedule;
     background: var(--Purple-100);
     text-align: center;
     padding: 2.8rem 1.4rem;
-    display: grid;
-    gap: 2rem;
     
     img {
         width: 100%;
+        margin: 2rem 0;
+        vertical-align: top;
     }
 }
 .grow {
+    grid-area: grow;
     background: var(--Purple-500);
     text-align: center;
     padding: 2.1rem 4rem;
@@ -116,6 +132,7 @@ body {
     }
 }
 .faster {
+    grid-area: faster;
     background: var(--White);
     padding: 1.6rem 1.6rem;
 
@@ -137,6 +154,7 @@ body {
     }
 }
 .create {
+    grid-area: create;
     background: var(--Yellow-100);
     padding: 2.5rem ;
 
@@ -149,10 +167,59 @@ body {
     }
 }
 .write{
+    grid-area: write;
     background: var(--Yellow-500);
     padding: 2rem;
+
     img {
         width: 18rem;
         margin-top: 2rem;
     }
 }
+
+@media screen and (min-width:1300px){
+    .grid {
+        max-width: 1250px;
+        grid-template-areas: "create social social   schedule"
+                             "create manage maintain schedule"
+                             "write  manage maintain schedule"
+                             "write  faster grow     grow";
+        grid-template-columns: repeat(4, 1fr);
+    }
+    .create {
+        display: grid;
+        justify-content: center;
+        align-content: center;
+
+    }
+    .schedule {
+        text-align: left;
+        overflow: hidden;
+
+        img {
+            width: 22rem;  
+        }
+    }
+    .manage {
+        overflow: hidden;
+        img {
+            width: 23rem;
+        }
+    }
+    .maintain {
+        img {
+            width: 100%;
+        }
+    }
+    .grow {
+        text-align: left;
+        display: flex;
+        padding: 1.4rem;
+        align-items: center;
+
+        img {
+            width: 19rem;
+            margin-bottom: auto;
+        }
+    }
+}   
